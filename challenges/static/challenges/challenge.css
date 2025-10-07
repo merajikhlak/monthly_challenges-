@@ -1,0 +1,14 @@
+body h1{
+    color: rgb(26, 150, 80) !important;
+    font-size: 3rem !important;
+    text-align: center !important;
+}
+body h2{
+    color: rgb(220, 222, 221) !important;
+    text-align: center !important;
+}
+.fallback {
+    color: yellow !important;
+    text-align:center ;
+    color:white;
+}
